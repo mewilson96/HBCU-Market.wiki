@@ -11,13 +11,36 @@ Welcome to the HBCU-Market wiki!
  Examples of similar apps: Ebay & Craig's List
 
   * [Technical](#technical)
-    * [Screens](#Screens)
-    * [External services](#external-services)
+    * [Screens](#Screens)-
+     1) The first screen will be the login screen. It will allow users to either log in, or continue to browse items as a guest
+
+     2) The home screen will allows you to see the items that students from different HBCUs have made. You can also search for an item/ creator. There is a cart in the top corner of the app that users can click on to see what they've bought.
+
+     3) The profile screen will have three options: Your cart, Help/ Contact info, Upload merchandise. To use these options you are required to log in.
+
+     4)Your cart  screen will let you see what purchases you've made
+
+     5)  Upload merchandise will give you a list of the items that you're selling and how much of each item are left. It will also allow you to add items to that list and update
+
+     6) The add screen allows you to upload a picture of the items you're selling, a description of the item, what school you go to, how much of the item that you have, and a category that it fits in
+
+     7) The notification screen will allow you to turn on notification to alert you to when an item is back in stock.
+
+     8) The payment screen allow you to input the info you need to pay for an item you've purchased
+
+     9) The item screen will allow you to see a bigger picture of the item you're trying to purchase with a brief description. It will allow you to add it to your cart and putting it on your watchlist.
+
+    * [External services](#external-services) - I'll need firebase for user login, and I'll need the Stripe API to handle payments
+
+
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
-  * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
+ 
+ * [MVP Milestones](#mvp-milestones)
+    * [Week 1](#week-1) - Finish login and on-boarding screen. Start with home screen
+
+    * [Week 2](#week-2) - Finish home screen if not completed over the weekend. Finish notification screen and profile page. Finish extensions of profile page
+
+    * [Week 3](#week-3) - Finish up the app by doing the payment info and add final touches
 
 ---
 
@@ -54,22 +77,4 @@ Welcome to the HBCU-Market wiki!
 
 #### Data models
 * [list all Firebase data models your app will need]
-
-[Back to top ^](#)
-
----
-
-### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-
-#### Week 1
-_planning your app_
-* [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
 
